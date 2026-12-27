@@ -1,6 +1,6 @@
 # ManualFill
 
-[Download the demo](https://github.com/orcaaa26/ManualFill/archive/refs/heads/main.zip) · [简体中文](README.zh-CN.md) · [User guide](docs/guide.md) · [Design decisions](docs/case-study.md) · [Tests](docs/testing.md)
+**[Live demo](https://orcaaa26.github.io/ManualFill/)** · [Download the demo](https://github.com/orcaaa26/ManualFill/archive/refs/heads/main.zip) · [简体中文](README.zh-CN.md) · [User guide](docs/guide.md) · [Design decisions](docs/case-study.md) · [Tests](docs/testing.md)
 
 
 **Offline Excel localisation and review for technical writers.** Reuse approved wording, inspect exceptions and export a new workbook. The sample takes a fictional TF-08 tower fan from an English worksheet to eight target languages.

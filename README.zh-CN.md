@@ -1,6 +1,6 @@
 # ManualFill
 
-[下载演示包](https://github.com/orcaaa26/ManualFill/archive/refs/heads/main.zip) · [English](README.md) · [设计案例](docs/case-study.md) · [测试方法](docs/testing.md)
+**[在线体验](https://orcaaa26.github.io/ManualFill/)** · [下载演示包](https://github.com/orcaaa26/ManualFill/archive/refs/heads/main.zip) · [English](README.md) · [设计案例](docs/case-study.md) · [测试方法](docs/testing.md)
 
 
 一套离线运行的 Excel 多语言回填与复核工具。演示使用虚构的 TF-08 塔扇，包含英语原文和德、法、西、意、葡、荷、波斯、阿拉伯语八种译文。示例译文仅用于测试。

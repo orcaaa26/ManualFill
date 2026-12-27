@@ -1,0 +1,12 @@
+node_modules/
+__pycache__/
+.env*
+*.exe
+*.zip
+*.xlsx
+!examples/Tower.xlsx
+!examples/Reference.xlsx
+!examples/Result.xlsx
+Review-v*.html
+.DS_Store
+*.log

@@ -1,0 +1,15 @@
+EN|DE|FR|ES|IT|PT|NL|FA|AR
+Tower fan|Turmventilator|Ventilateur colonne|Ventilador de torre|Ventilatore a torre|Ventoinha de torre|Torenventilator|پنکه برجی|مروحة برجية
+Package contents|Lieferumfang|Contenu de la boîte|Contenido de la caja|Contenuto della confezione|Conteúdo da caixa|Inhoud van de doos|محتویات بسته|محتويات العبوة
+Remote control|Fernbedienung|Télécommande|Mando a distancia|Telecomando|Comando à distância|Afstandsbediening|کنترل از راه دور|جهاز التحكم عن بُعد
+Base|Standfuß|Socle|Base|Base|Base|Voet|پایه|القاعدة
+Fan speed|Lüftergeschwindigkeit|Vitesse de ventilation|Velocidad del ventilador|Velocità della ventola|Velocidade da ventoinha|Ventilatorsnelheid|سرعت فن|سرعة المروحة
+3 speeds|3 Stufen|3 vitesses|3 velocidades|3 velocità|3 velocidades|3 standen|۳ سرعت|٣ سرعات
+Timer|Zeitschaltuhr|Minuterie|Temporizador|Timer|Temporizador|Timer|زمان‌سنج|المؤقت
+Sleep mode|Schlafmodus|Mode nuit|Modo nocturno|Modalità notte|Modo noturno|Slaapstand|حالت خواب|وضع السكون
+Oscillation|Oszillation|Oscillation|Oscilación|Oscillazione|Oscilação|Oscillatie|نوسان|التأرجح
+⅓"|⅓ Zoll|⅓ po|⅓ pulg.|⅓ di pollice|⅓ pol.|⅓ inch|⅓ اینچ|⅓ بوصة
+Cleaning|Reinigung|Nettoyage|Limpieza|Pulizia|Limpeza|Reiniging|تمیز کردن|التنظيف
+Specifications|Technische Daten|Caractéristiques|Especificaciones|Specifiche|Especificações|Specificaties|مشخصات|المواصفات
+Select a speed.|Wählen Sie eine Stufe.|Sélectionnez une vitesse.|Seleccione una velocidad.|Seleziona una velocità.|Selecione uma velocidade.|Kies een snelheid.|یک سرعت انتخاب کنید.|اختر سرعة.
+1. Press Mode.\n2. Select Sleep.|1. Modus drücken.\n2. Schlafmodus wählen.|1. Appuyez sur Mode.\n2. Choisissez le mode nuit.|1. Pulse Modo.\n2. Elija el modo nocturno.|1. Premi Modalità.\n2. Seleziona Notte.|1. Prima Modo.\n2. Selecione Noite.|1. Druk op Modus.\n2. Kies Slaapstand.|۱. دکمه حالت را فشار دهید.\n۲. حالت خواب را انتخاب کنید.|1. اضغط على زر الوضع.\n2.اختر وضع السكون.

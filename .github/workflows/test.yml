@@ -1,0 +1,22 @@
+name: Sample workbook checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: python build.py && git diff --exit-code ManualFill.html
+      - run: npm install --no-save xml-js@1.6.11
+      - run: node tests/run.cjs
+      - run: pip install openpyxl pillow playwright
+      - run: python -m playwright install --with-deps chromium
+      - run: python tests/browser.py
+      - run: python tests/verify.py browser-result.xlsx
